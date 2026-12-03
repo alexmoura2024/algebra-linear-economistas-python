@@ -1,0 +1,10 @@
+import numpy as np
+S = np.array([[4.,1.],[1.,2.]])
+lam, Q = np.linalg.eigh(S)
+assert np.allclose(Q @ np.diag(lam) @ Q.T, S)
+one = np.ones(2)
+z = np.linalg.solve(S, one)
+w = z / z.sum()
+assert np.allclose(w, [.25,.75])
+assert np.isclose(w @ S @ w, 1.75)
+print('pesos:', w, 'variancia:', w @ S @ w)

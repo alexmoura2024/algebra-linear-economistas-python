@@ -1,0 +1,27 @@
+OK capitulos/cap01/bloco_01.py
+OK capitulos/cap02/bloco_01.py
+OK capitulos/cap03/bloco_01.py
+OK capitulos/cap04/bloco_01.py
+OK capitulos/cap05/bloco_01.py
+OK capitulos/cap06/bloco_01.py
+OK capitulos/cap07/bloco_01.py
+OK capitulos/cap07/bloco_02.py
+OK capitulos/cap08/bloco_01.py
+OK capitulos/cap08/bloco_02.py
+OK capitulos/cap09/bloco_01.py
+OK capitulos/cap09/bloco_02.py
+OK capitulos/cap10/bloco_01.py
+OK capitulos/cap10/bloco_02.py
+OK capitulos/cap11/bloco_01.py
+OK capitulos/cap11/bloco_02.py
+OK capitulos/cap12/bloco_01.py
+OK capitulos/cap12/bloco_02.py
+OK capitulos/cap13/bloco_01.py
+OK capitulos/cap13/bloco_02.py
+OK capitulos/cap14/bloco_01.py
+OK capitulos/cap14/bloco_02.py
+OK capitulos/cap15/bloco_01.py
+OK capitulos/cap15/bloco_02.py
+OK capitulos/cap16/bloco_01.py
+OK capitulos/cap16/bloco_02.py
+26/26 blocos aprovados
